@@ -9,9 +9,9 @@ LogRocket.init('app/id');
 const root = ReactDOM.createRoot(document.getElementById('rootVetri'));
 //#region method1
 root.render(
-  // <React.StrictMode>                           {/* In short, StrictMode helps to identify unsafe, legacy, or deprecated APIs/lifecycles. It's used for highlighting possible problems. Since it's a developer tool, it runs only in development mode. It renders every component inside the web app twice in order to identify and detect any problems in the app and show warning messages */}
+  <React.StrictMode>                           {/* In short, StrictMode helps to identify unsafe, legacy, or deprecated APIs/lifecycles. It's used for highlighting possible problems. Since it's a developer tool, it runs only in development mode. It renders every component inside the web app twice in order to identify and detect any problems in the app and show warning messages */}
     <App />
-  // </React.StrictMode>
+   </React.StrictMode>
 );
 //#endregion method1
 
