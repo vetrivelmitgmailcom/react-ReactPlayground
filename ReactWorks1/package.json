@@ -1,0 +1,66 @@
+{
+  "name": "reactfirst",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "@mui/material": "^5.14.7",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.5.0",
+    "circular-json": "^0.5.9",
+    "cors": "^2.8.5",
+    "cors-anywhere": "^0.4.4",
+    "express": "^4.18.2",
+    "logrocket": "^5.0.1",
+    "morgan": "^1.10.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-iframe": "^1.8.5",
+    "react-scripts": "5.0.1",
+    "sass": "^1.66.1",
+    "web-vitals": "^2.1.4",
+    "winston": "^3.10.0"
+  },
+  "scripts": {
+    "comments": [
+      "'start': 'react-scripts start',  here default port is local port,if you want to change this use =>'set port=5000'",
+      "=>'npm start'",
+      "(or)",
+      "=>'set port=5000 && npm start' in a single line in cmd",
+      "=>But this port is initialize for all local server in visual studio"
+    ],
+    "start": "set port=5000 && react-scripts start",
+    "comments2": [
+      "here port=5000 is only for this project,if you want to run a project use => 'npm start' in cmd",
+      "=> But This line enable port only for this project"
+    ],
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "http-proxy-middleware": "^2.0.6",
+    "react-router-dom": "^6.15.0"
+  }
+}

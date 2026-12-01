@@ -1,0 +1,40 @@
+{
+  "userList":[{
+        "userId": 1,
+        "id": 1,
+        "title": "User 1",
+        "completed": false
+    },
+    {
+        "userId": 2,
+        "id": 2,
+        "title": "User 2",
+        "completed": false
+    },
+    {
+        "userId": 3,
+        "id": 3,
+        "title": "User 3",
+        "completed": false
+    }],
+
+    "userList2":[{
+        "userId": 4,
+        "id": 4,
+        "title": "User 4",
+        "completed": false
+    },
+    {
+        "userId": 5,
+        "id": 5,
+        "title": "User 5",
+        "completed": false
+    },
+    {
+        "userId": 6,
+        "id": 6,
+        "title": "User 6",
+        "completed": false
+    }
+]
+}

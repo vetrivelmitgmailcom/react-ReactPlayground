@@ -1,0 +1,12 @@
+$myColor: red;
+$alignment:center;   //you can't assign variable like this inside the css file,but assign variable in sass file is possible
+
+.c {
+  color: $myColor;
+  text-align: $alignment;
+}
+
+h1.d {
+    color: $myColor;
+    text-align: $alignment;
+  }

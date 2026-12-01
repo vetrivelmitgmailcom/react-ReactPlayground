@@ -1,0 +1,52 @@
+
+center h1 {
+ color: green;
+ text-decoration-line:underline overline ;
+  }
+
+  
+center.ReactHooks h1 {
+  color: red;
+  text-decoration-line:underline overline ;
+   }
+
+
+.MenuHeader{
+  text-decoration-line:underline;
+}
+
+  #circular_json {
+    height:500px;
+    overflow: scroll;
+    white-space: nowrap;
+   }
+
+   #result1,#result2 {
+    height:800px;
+    overflow: scroll;
+    white-space: nowrap;
+   }
+
+   .left{
+    float:left;
+    width:40%;
+    }
+    .right{
+    float:left;
+    width:60%;
+    }
+
+    .leftButton{
+      float:left;
+      width:100%;
+      }
+
+
+      hr {
+        background-color:green;
+        height: 8px;
+      }
+
+      .redColor{
+        color:red;
+      }
